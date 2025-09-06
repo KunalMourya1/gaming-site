@@ -1,0 +1,364 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>GameZone - Ultimate Gaming Experience</title>
+    <link rel="stylesheet" href="gaming-styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700;900&family=Rajdhani:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <div class="background-particles"></div>
+    
+    <!-- Navigation Header -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="nav-logo">
+                <i class="fas fa-gamepad"></i>
+                <span>GameZone</span>
+            </div>
+            <ul class="nav-menu">
+                <li class="nav-item"><a href="#home" class="nav-link">Home</a></li>
+                <li class="nav-item"><a href="#games" class="nav-link">Games</a></li>
+                <li class="nav-item"><a href="#tournaments" class="nav-link">Tournaments</a></li>
+                <li class="nav-item"><a href="#leaderboard" class="nav-link">Leaderboard</a></li>
+                <li class="nav-item"><a href="#contact" class="nav-link">Contact</a></li>
+            </ul>
+            <div class="hamburger">
+                <span class="bar"></span>
+                <span class="bar"></span>
+                <span class="bar"></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="hero-content">
+            <h1 class="hero-title">
+                Welcome to the <span class="gradient-text">Future</span> of Gaming
+            </h1>
+            <p class="hero-subtitle">Experience next-level gaming with stunning visuals, competitive tournaments, and endless entertainment</p>
+            <div class="hero-buttons">
+                <button class="btn btn-primary" id="playNowBtn">
+                    <i class="fas fa-play"></i> Play Now
+                </button>
+                <button class="btn btn-secondary" id="exploreBtn">
+                    <i class="fas fa-compass"></i> Explore Games
+                </button>
+            </div>
+        </div>
+        <div class="hero-image">
+            <div class="game-controller">
+                <i class="fas fa-gamepad"></i>
+            </div>
+        </div>
+    </section>
+
+    <!-- Featured Games Section -->
+    <section id="games" class="games-section">
+        <div class="container">
+            <h2 class="section-title">Featured Games</h2>
+            <div class="games-grid">
+                <div class="game-card" data-game="action">
+                    <div class="game-image">
+                        <div class="game-placeholder">
+                            <i class="fas fa-rocket"></i>
+                        </div>
+                        <div class="game-overlay">
+                            <button class="play-btn">Play Game</button>
+                        </div>
+                    </div>
+                    <div class="game-info">
+                        <h3>Space Warriors</h3>
+                        <p>Epic space combat adventure</p>
+                        <div class="game-rating">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                        </div>
+                        <small style="color: rgba(255,255,255,0.6); margin-top: 0.5rem; display: block;">🚀 Click for info!</small>
+                    </div>
+                </div>
+
+                <div class="game-card" data-game="racing">
+                    <div class="game-image">
+                        <div class="game-placeholder">
+                            <i class="fas fa-car"></i>
+                        </div>
+                        <div class="game-overlay">
+                            <button class="play-btn">Play Game</button>
+                        </div>
+                    </div>
+                    <div class="game-info">
+                        <h3>Turbo Rush</h3>
+                        <p>High-speed racing thrills</p>
+                        <div class="game-rating">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="far fa-star"></i>
+                        </div>
+                        <small style="color: rgba(255,255,255,0.6); margin-top: 0.5rem; display: block;">🏎️ Click for info!</small>
+                    </div>
+                </div>
+
+                <div class="game-card" data-game="puzzle">
+                    <div class="game-image">
+                        <div class="game-placeholder">
+                            <i class="fas fa-puzzle-piece"></i>
+                        </div>
+                        <div class="game-overlay">
+                            <a href="mathquiz.html" class="play-btn">Play Math Quiz</a>
+                        </div>
+                    </div>
+                    <div class="game-info">
+                        <h3>Mind Bender</h3>
+                        <p>Math Quiz Challenge Game</p>
+                        <div class="game-rating">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                        </div>
+                        <small style="color: rgba(255,255,255,0.6); margin-top: 0.5rem; display: block;">🎮 Click to play!</small>
+                    </div>
+                </div>
+
+                <div class="game-card" data-game="adventure">
+                    <div class="game-image">
+                        <div class="game-placeholder">
+                            <i class="fas fa-dragon"></i>
+                        </div>
+                        <div class="game-overlay">
+                            <a href="index.html" class="play-btn">Play Snake Game</a>
+                        </div>
+                    </div>
+                    <div class="game-info">
+                        <h3>Dragon Quest Snake</h3>
+                        <p>Math Snake Adventure Game</p>
+                        <div class="game-rating">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                        </div>
+                        <small style="color: rgba(255,255,255,0.6); margin-top: 0.5rem; display: block;">🐉 Click to play!</small>
+                    </div>
+                </div>
+
+                <div class="game-card" data-game="existing">
+                    <div class="game-image">
+                        <div class="game-placeholder">
+                            <i class="fas fa-calculator"></i>
+                        </div>
+                        <div class="game-overlay">
+                            <a href="index.html" class="play-btn">Play Math Snake</a>
+                        </div>
+                    </div>
+                    <div class="game-info">
+                        <h3>Math Snake Adventure</h3>
+                        <p>Learn math while playing snake</p>
+                        <div class="game-rating">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                        </div>
+                        <small style="color: rgba(255,255,255,0.6); margin-top: 0.5rem; display: block;">🐍 Click to play!</small>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Interactive Demo Section -->
+    <section class="demo-section">
+        <div class="container">
+            <h2 class="section-title">Interactive Features</h2>
+            <div class="demo-grid">
+                <div class="demo-card" id="colorDemo">
+                    <h3>Color Mixer</h3>
+                    <div class="color-mixer">
+                        <div class="color-display" id="colorDisplay"></div>
+                        <div class="color-controls">
+                            <input type="range" id="redSlider" min="0" max="255" value="255" class="slider red">
+                            <input type="range" id="greenSlider" min="0" max="255" value="0" class="slider green">
+                            <input type="range" id="blueSlider" min="0" max="255" value="0" class="slider blue">
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="demo-card" id="particleDemo">
+                    <h3>Particle Effect</h3>
+                    <div class="particle-container" id="particleContainer">
+                        <canvas id="particleCanvas" width="300" height="200"></canvas>
+                    </div>
+                    <button class="btn btn-primary" id="particleBtn">Create Particles</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Tournaments Section -->
+    <section id="tournaments" class="tournaments-section">
+        <div class="container">
+            <h2 class="section-title">Upcoming Tournaments</h2>
+            <div class="tournaments-grid">
+                <div class="tournament-card">
+                    <div class="tournament-header">
+                        <h3>Championship Series</h3>
+                        <div class="prize-pool">$50,000</div>
+                    </div>
+                    <div class="tournament-info">
+                        <p><i class="fas fa-calendar"></i> Dec 15, 2024</p>
+                        <p><i class="fas fa-users"></i> 128 Players</p>
+                        <p><i class="fas fa-trophy"></i> Winner Takes All</p>
+                    </div>
+                    <button class="btn btn-tournament">Register Now</button>
+                </div>
+
+                <div class="tournament-card">
+                    <div class="tournament-header">
+                        <h3>Speed Run Challenge</h3>
+                        <div class="prize-pool">$25,000</div>
+                    </div>
+                    <div class="tournament-info">
+                        <p><i class="fas fa-calendar"></i> Dec 20, 2024</p>
+                        <p><i class="fas fa-users"></i> 64 Players</p>
+                        <p><i class="fas fa-clock"></i> Time Attack</p>
+                    </div>
+                    <button class="btn btn-tournament">Register Now</button>
+                </div>
+
+                <div class="tournament-card">
+                    <div class="tournament-header">
+                        <h3>Team Battle Royale</h3>
+                        <div class="prize-pool">$75,000</div>
+                    </div>
+                    <div class="tournament-info">
+                        <p><i class="fas fa-calendar"></i> Jan 5, 2025</p>
+                        <p><i class="fas fa-users"></i> 32 Teams</p>
+                        <p><i class="fas fa-crosshairs"></i> Squad Mode</p>
+                    </div>
+                    <button class="btn btn-tournament">Register Now</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Leaderboard Section -->
+    <section id="leaderboard" class="leaderboard-section">
+        <div class="container">
+            <h2 class="section-title">Top Players</h2>
+            <div class="leaderboard">
+                <div class="leaderboard-item rank-1">
+                    <div class="rank">#1</div>
+                    <div class="player-info">
+                        <div class="player-avatar">
+                            <i class="fas fa-crown"></i>
+                        </div>
+                        <div class="player-details">
+                            <h4>ProGamer2024</h4>
+                            <p>Master Tier</p>
+                        </div>
+                    </div>
+                    <div class="score">99,850</div>
+                </div>
+
+                <div class="leaderboard-item rank-2">
+                    <div class="rank">#2</div>
+                    <div class="player-info">
+                        <div class="player-avatar">
+                            <i class="fas fa-medal"></i>
+                        </div>
+                        <div class="player-details">
+                            <h4>ElitePlayer</h4>
+                            <p>Diamond Tier</p>
+                        </div>
+                    </div>
+                    <div class="score">89,320</div>
+                </div>
+
+                <div class="leaderboard-item rank-3">
+                    <div class="rank">#3</div>
+                    <div class="player-info">
+                        <div class="player-avatar">
+                            <i class="fas fa-trophy"></i>
+                        </div>
+                        <div class="player-details">
+                            <h4>GameMaster</h4>
+                            <p>Diamond Tier</p>
+                        </div>
+                    </div>
+                    <div class="score">87,540</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Color Theme Selector -->
+    <div class="theme-selector">
+        <button class="theme-btn active" data-theme="default">
+            <span class="theme-color" style="background: linear-gradient(45deg, #ff6b35, #f7931e)"></span>
+        </button>
+        <button class="theme-btn" data-theme="blue">
+            <span class="theme-color" style="background: linear-gradient(45deg, #4facfe, #00f2fe)"></span>
+        </button>
+        <button class="theme-btn" data-theme="purple">
+            <span class="theme-color" style="background: linear-gradient(45deg, #667eea, #764ba2)"></span>
+        </button>
+        <button class="theme-btn" data-theme="green">
+            <span class="theme-color" style="background: linear-gradient(45deg, #11998e, #38ef7d)"></span>
+        </button>
+    </div>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>GameZone</h3>
+                    <p>Your ultimate destination for premium gaming experiences.</p>
+                    <div class="social-links">
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                        <a href="#"><i class="fab fa-facebook"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-youtube"></i></a>
+                    </div>
+                </div>
+                <div class="footer-section">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="#home">Home</a></li>
+                        <li><a href="#games">Games</a></li>
+                        <li><a href="#tournaments">Tournaments</a></li>
+                        <li><a href="#leaderboard">Leaderboard</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Support</h4>
+                    <ul>
+                        <li><a href="#">Help Center</a></li>
+                        <li><a href="#contact">Contact Us</a></li>
+                        <li><a href="#">Bug Report</a></li>
+                        <li><a href="#">Feedback</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 GameZone. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="gaming-script.js"></script>
+</body>
+</html>
